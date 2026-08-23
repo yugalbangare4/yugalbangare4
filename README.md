@@ -17,7 +17,7 @@ I'm a BBA student who spends most of my free time writing code, not because I ha
 
 - 🎓 BBA student, Pune
 - 💻 Comfortable across the stack: backend (Node/Express/Prisma), frontend (React), and mobile (Flutter)
-- 🧠 Interested in fintech, personal-finance tools, and products where "boring" business logic meets good UX
+- 🧠 Interested in creating software products where "boring" business logic meets good User experience
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/yugal-bangare)
 
 ---
@@ -40,11 +40,4 @@ I'm a BBA student who spends most of my free time writing code, not because I ha
 <img src="https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white">
 <img src="https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white">
 <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
-</p>
-
----
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=yugalbangare4&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" width="48%">
-<img src="https://streak-stats.demolab.com?user=yugalbangare4&hide_border=true" alt="GitHub streak" width="48%">
 </p>
