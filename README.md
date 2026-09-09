@@ -15,10 +15,10 @@ BBA student who builds things instead of just studying them.
 
 I'm a BBA student who spends most of my free time writing code, not because I have to, but because I like turning ideas into things that actually run. I care about the intersection of business thinking and building — understanding *why* something should exist, then shipping it myself instead of just writing a proposal for it.
 
-- 🎓 BBA student, Pune
-- 💻 Comfortable across the stack: backend (Node/Express/Prisma), frontend (React), and mobile (Flutter)
-- 🧠 Interested in creating software products where "boring" business logic meets good User experience
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/yugal-bangare)
+- BBA student, Pune
+- Comfortable across the stack: backend (Node/Express/Prisma), frontend (React), and mobile (Flutter)
+- Interested in creating software products where "boring" business logic meets good User experience
+- Reach me on [LinkedIn](https://www.linkedin.com/in/yugal-bangare)
 
 ---
 
