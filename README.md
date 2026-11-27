@@ -13,7 +13,7 @@ BBA student who builds things instead of just studying them.
 
 ### About
 
-I'm a BBA student who spends most of my free time writing code, not because I have to, but because I like turning ideas into things that actually run. I care about the intersection of business thinking and building — understanding *why* something should exist, then shipping it myself instead of just writing a proposal for it.
+I'm a BBA student who spends most of my free time Vibe Coding, not because I have to, but because I like turning ideas into things that actually run. I care about the intersection of business thinking and building — understanding *why* something should exist, then shipping it myself instead of just writing a proposal for it.
 
 - BBA student, Pune
 - Comfortable across the stack: backend (Node/Express/Prisma), frontend (React), and mobile (Flutter)
